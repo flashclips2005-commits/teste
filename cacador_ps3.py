@@ -30,9 +30,7 @@ SITES = {
 ALVOS = {
     "Minecraft": r"minecraft",
     "Dante's Inferno": r"dante ?s? inferno",
-    "God of War Collection": r"(god of war|gow) collection",
-    "God of War Saga": r"(god of war|gow) saga|saga (do )?(god of war|gow)",
-    "God of War Ascension": r"(god of war|gow) as[cs]?en[cst]ion",
+     "God of War": r"(god of war|\bgow\b)(?! (3|iii)\b)",
 }
 
 LOTE = r"\b(lote|jogos|kit|combo|pacote)\b"
