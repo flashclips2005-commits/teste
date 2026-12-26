@@ -16,10 +16,11 @@ ARQUIVO_VISTOS = Path("vistos.json")
 
 BUSCAS = [
     "lote jogos ps3",
-    "jogos ps3",
     "minecraft ps3",
+    "borderlands ps3",
+    "borderlands 2 ps3",
+    "borderlands pre sequel ps3",
     "dantes inferno ps3",
-    "god of war ps3",
 ]
 
 SITES = {
@@ -29,8 +30,8 @@ SITES = {
 
 ALVOS = {
     "Minecraft": r"minecraft",
+    "Borderlands": r"borderlands",
     "Dante's Inferno": r"dante ?s? inferno",
-     "God of War": r"(god of war|\bgow\b)(?! (3|iii)\b)",
 }
 
 LOTE = r"\b(lote|jogos|kit|combo|pacote)\b"
