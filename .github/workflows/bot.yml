@@ -18,8 +18,8 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: vistos.json
-          key: vistos-${{ github.run_id }}
-          restore-keys: vistos-
+          key: vistos2-${{ github.run_id }}
+          restore-keys: vistos2-
       - run: xvfb-run -a python -u cacador_ps3.py
         env:
           UMA_VEZ: "1"
