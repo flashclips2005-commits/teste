@@ -117,7 +117,7 @@ def rodada(pagina, vistos):
             try:
                 completo = ler_anuncio(pagina, url)
                 achados, eh_lote, eh_ps3 = analisar(f"{slug} {completo}")
-                if achados and eh_lote and eh_ps3:
+                if achados and eh_ps3:
                     preco = re.search(r"R\$\s?[\d.,]+", resumo)
                     avisar(f"{site} | {', '.join(achados)} | {preco.group() if preco else 'preco ?'}\n{url}", url)
                 vistos.add(url)
